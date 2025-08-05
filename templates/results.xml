@@ -1,0 +1,11 @@
+<CiscoIPPhoneDirectory>
+<Title>NZSIP Directory</Title>
+<Prompt>Select</Prompt>
+{% for itm in data %}
+<DirectoryEntry>
+  <Name>{{ itm.cn }}</Name>
+  <Telephone>{{ itm.telephoneNumber}}</Telephone>
+</DirectoryEntry>
+{% endfor %}
+</CiscoIPPhoneDirectory>
+
