@@ -1,7 +1,7 @@
 <CiscoIPPhoneInput> 
 <Title>NZSIP Phonebook</Title> 
 <Prompt>Directory Lookup</Prompt> 
-<URL>{{ config.site_url }}search</URL>
+<URL>{{ config.site_url }}cisco/search</URL>
 <InputItem> 
 <DisplayName>Filter</DisplayName> 
 <QueryStringParam>q</QueryStringParam> 

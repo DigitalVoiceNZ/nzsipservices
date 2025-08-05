@@ -107,8 +107,8 @@ if __name__ == "__main__":
 
     root = resource.Resource()
     #root.putChild(b"", Page(template=tmpl_home, part='home'))
-    root.putChild(b"directory", Page(template=tmpl_dirapp, headers=[(b'Content-Type', b'application/xml')]))
-    root.putChild(b"search", Directory()),
+    root.putChild(b"cisco/directory", Page(template=tmpl_dirapp, headers=[(b'Content-Type', b'application/xml')]))
+    root.putChild(b"cisco/search", Directory()),
 
     site = Site(root)
 
